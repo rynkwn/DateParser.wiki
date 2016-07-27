@@ -27,7 +27,7 @@ These functions handle parsing specific cases, and are usually only called after
 
 * `slash_date(word, creation_date = nil)`
 
-Given a single word, assumes the word (a string) is of the form XX/XX and returns the appropriate Date object. If not possible, returns nil.
+Given a single word, assumes the word (a string) is of the form XX/XX and returns the appropriate Date object. If not possible, returns `nil`.
 
 * `month_day(words, creation_date = nil)`
 
