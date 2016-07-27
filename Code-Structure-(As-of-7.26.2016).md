@@ -1,8 +1,14 @@
+# What is this page for?
+
+This page is meant to make the code structure of this gem easy to understand by providing an overview of the most critical methods and files. Ideally, this'll make forks and any modifications _you_ need to make a bit more straightforward.
+
+# Code Structure:
+
 `NaturalDateParsing` is the heart of this gem, handling all the mechanics of parsing. It strongly assumes having cleaned text from `DateParser`.
 
 **Note:** As a rule of thumb, if the parameter is `word`, it's a String. If the parameter is `words`, then it's an array containing strings.
 
-# Major Methods in NaturalDateParser
+## Major Methods in NaturalDateParser
 
 * `interpret_date(txt, creation_date = nil, parse_single_years = false)`
 
@@ -21,7 +27,7 @@ Parses a single word and returns a Date object.
 `words` is an array of two strings, both downcased, stripped words. Returns a Date.
 
 
-# Helper Parse Functions in NaturalDateParser
+## Helper Parse Functions in NaturalDateParser
 
 These functions handle parsing specific cases, and are usually only called after the input passes some check.
 
